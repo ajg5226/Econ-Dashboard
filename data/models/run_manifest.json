@@ -1,6 +1,6 @@
 {
-  "timestamp_utc": "2026-11-08T09:49:14.826793Z",
-  "git_sha": "71e72ec14a440bb44913c490142de039bd59ed81",
+  "timestamp_utc": "2026-11-15T10:19:26.983518Z",
+  "git_sha": "b86e545b22fc8a2d78a17b5f33fa16fd84bcc972",
   "python_version": "3.11.18",
   "horizon_months": 6,
   "train_end_date": null,
@@ -25,18 +25,18 @@
     "chauvet_piger_benchmark": 0.3333333333333333
   },
   "ensemble_metrics": {
-    "auc": 0.7397563676633444,
-    "pr_auc": 0.16845437143317696,
-    "brier": 0.05505705422512085,
-    "logloss": 0.25941835675683883
+    "auc": 0.7209302325581395,
+    "pr_auc": 0.161617409494768,
+    "brier": 0.05522266786959716,
+    "logloss": 0.26512649351405393
   },
   "predictions_rows": 142,
   "latest_prediction_date": "2026-11-30",
   "latest_known_outcome_date": "2026-05-31",
   "threshold_diagnostics": {
     "winner_threshold": 0.1,
-    "winner_f1": 0.93913,
-    "threshold_plateau_width_01": 6,
+    "winner_f1": 0.938596,
+    "threshold_plateau_width_01": 7,
     "threshold_plateau_width_005": 2,
     "threshold_plateau_range": [
       0.1,
