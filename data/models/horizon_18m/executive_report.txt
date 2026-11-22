@@ -1,19 +1,19 @@
 ================================================================================
 RECESSION PREDICTION ENGINE — EXECUTIVE REPORT
-Report Generated: 2026-11-15 10:24:20
+Report Generated: 2026-11-22 10:46:45
 ================================================================================
 
 RECESSION PROBABILITY — 18 MONTHS FORWARD
 As of: 2025-05-31
-Decision Threshold: 0.350 (optimized via calibrated training F1 with precision/recall tie-breaks)
+Decision Threshold: 0.380 (optimized via calibrated training F1 with precision/recall tie-breaks)
 --------------------------------------------------------------------------------
 
 MODEL PREDICTIONS:
-  PROBIT              :  31.2%  (weight: 0.333)
-  RANDOM_FOREST       :  45.6%  (weight: 0.333)
-  XGBOOST             :  42.5%  (weight: 0.333)
+  PROBIT              :  31.0%  (weight: 0.333)
+  RANDOM_FOREST       :  47.0%  (weight: 0.333)
+  XGBOOST             :  44.2%  (weight: 0.333)
   MARKOV_SWITCHING    :  50.0%  (diagnostic only)
-  ENSEMBLE            :  33.8%  (equal weight active)
+  ENSEMBLE            :  34.1%  (equal weight active)
 
 ================================================================================
 SIGNAL: ELEVATED RISK — Approaching recession threshold

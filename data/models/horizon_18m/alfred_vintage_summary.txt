@@ -1,4 +1,4 @@
 ALFRED vintage checks: 5 date(s)
-Mean absolute revised-vintage gap: 7.93%
-Mean signed gap (revised - vintage): 5.85%
-Max absolute gap: 21.76%
+Mean absolute revised-vintage gap: 7.46%
+Mean signed gap (revised - vintage): -2.97%
+Max absolute gap: 11.97%

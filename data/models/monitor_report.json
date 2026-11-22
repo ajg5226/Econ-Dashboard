@@ -1,30 +1,30 @@
 {
-  "timestamp": "2026-11-15T10:23:38.378276",
+  "timestamp": "2026-11-22T10:45:40.481380",
   "checks": {
     "prediction_stability": {
       "status": "OK",
       "details": {
-        "current_6m_vol": 0.0016,
-        "historical_mean_vol": 0.0411,
-        "historical_max_vol": 0.4866,
-        "last_mom_change": 0.0012
+        "current_6m_vol": 0.0017,
+        "historical_mean_vol": 0.0439,
+        "historical_max_vol": 0.4887,
+        "last_mom_change": 0.002
       }
     },
     "model_disagreement": {
       "status": "WARNING",
       "details": {
         "current_spread": 0.45,
-        "current_std": 0.1856,
+        "current_std": 0.1891,
         "model_predictions": {
           "Probit": 0.0667,
-          "RandomForest": 0.1969,
-          "XGBoost": 0.1958,
+          "RandomForest": 0.1996,
+          "XGBoost": 0.2174,
           "MarkovSwitching": 0.5,
           "HamiltonBenchmark": 0.05,
           "ChauvetPigerBenchmark": 0.05,
-          "WrightProbit": 0.4346
+          "WrightProbit": 0.4531
         },
-        "mean_historical_spread": 0.213,
+        "mean_historical_spread": 0.2136,
         "p95_historical_spread": 0.7339
       }
     },
@@ -33,12 +33,12 @@
       "details": {
         "features_checked": 40,
         "features_drifted": 37,
-        "features_info": 14,
-        "features_warning": 23,
+        "features_info": 15,
+        "features_warning": 22,
         "features_critical": 0,
         "features_skipped_binary": 10,
         "features_failed": 0,
-        "mean_psi": 5.5605,
+        "mean_psi": 5.445,
         "max_psi": 9.9809,
         "thresholds": {
           "info": 0.25,
@@ -50,7 +50,7 @@
           "NFCI_Z": 9.069,
           "RESIDENTIAL_INV_Z": 8.822,
           "RESIDENTIAL_INV_YOY": 8.822,
-          "financial_ANFCI_MA6": 8.638
+          "leading_PNFI_MoM": 8.459
         }
       }
     },
@@ -58,9 +58,9 @@
       "status": "OK",
       "details": {
         "window_months": 24,
-        "mean_predicted": 0.0122,
+        "mean_predicted": 0.0135,
         "observed_rate": 0.0,
-        "calibration_gap": 0.0122,
+        "calibration_gap": 0.0135,
         "observed_months": 18
       }
     },
@@ -74,7 +74,7 @@
       "status": "OK",
       "details": {
         "latest_date": "2026-11-30",
-        "days_old": -15
+        "days_old": -8
       }
     }
   },
@@ -82,12 +82,12 @@
     {
       "level": "WARNING",
       "check": "model_disagreement",
-      "message": "High model disagreement: spread=45.0%. Models: Probit=6.7%, RandomForest=19.7%, XGBoost=19.6%, MarkovSwitching=50.0%, HamiltonBenchmark=5.0%, ChauvetPigerBenchmark=5.0%, WrightProbit=43.5%"
+      "message": "High model disagreement: spread=45.0%. Models: Probit=6.7%, RandomForest=20.0%, XGBoost=21.7%, MarkovSwitching=50.0%, HamiltonBenchmark=5.0%, ChauvetPigerBenchmark=5.0%, WrightProbit=45.3%"
     },
     {
       "level": "WARNING",
       "check": "feature_drift",
-      "message": "37 features drifted (0 CRITICAL \u226510.0, 23 WARNING \u22655.0, 14 INFO \u22650.25). Top: NFCI_Z=9.07, financial_NFCI_MA3=7.35, glr_CUMFNS_3M=5.05"
+      "message": "37 features drifted (0 CRITICAL \u226510.0, 22 WARNING \u22655.0, 15 INFO \u22650.25). Top: NFCI_Z=9.07, financial_NFCI_MA3=7.39, glr_CUMFNS_3M=5.18"
     }
   ],
   "alert_count": 2,

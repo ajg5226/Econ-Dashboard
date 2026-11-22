@@ -1,6 +1,6 @@
 ================================================================================
 RECESSION PREDICTION ENGINE — EXECUTIVE REPORT
-Report Generated: 2026-11-15 10:19:26
+Report Generated: 2026-11-22 10:40:10
 ================================================================================
 
 RECESSION PROBABILITY — 6 MONTHS FORWARD
@@ -10,8 +10,8 @@ Decision Threshold: 0.100 (optimized via calibrated training F1 with precision/r
 
 MODEL PREDICTIONS:
   PROBIT              :   4.0%  (weight: 0.333)
-  RANDOM_FOREST       :  15.2%  (weight: 0.333)
-  XGBOOST             :  19.6%  (diagnostic only)
+  RANDOM_FOREST       :  16.2%  (weight: 0.333)
+  XGBOOST             :  19.8%  (diagnostic only)
   MARKOV_SWITCHING    :  50.0%  (diagnostic only)
   ENSEMBLE            :   0.2%  (equal weight active)
 
@@ -47,14 +47,14 @@ METHODOLOGY:
 SECONDARY SIGNAL — 18 MONTHS FORWARD (A3 horizon)
 ================================================================================
 As of: 2026-11-30
-Ensemble probability (18M forward): 35.4%
-Decision threshold (18M):          35.0%
-Gap vs threshold:                  +0.4pp
-Signal:                            ELEVATED (crosses 18M threshold)
+Ensemble probability (18M forward): 35.6%
+Decision threshold (18M):          38.0%
+Gap vs threshold:                  -2.4pp
+Signal:                            CALM (below 18M threshold)
 
 Active models: probit, random_forest, xgboost
 Weights:       probit=0.33, random_forest=0.33, xgboost=0.33
-Training CV:   AUC 0.693, PR-AUC 0.219
+Training CV:   AUC 0.693, PR-AUC 0.206
 
 The 18M horizon is a secondary signal added post-A3. It asks:
 "Is a recession likely to start within the next 18 months?"
@@ -63,5 +63,5 @@ predictions surface stronger peaks for Dot-com / S&L / GFC
 than 6M does — useful for early-stage monitoring. The 6M
 signal above remains the primary, more time-specific forecast.
 
-Model artifacts: data/models/horizon_18m/ (git SHA b86e545b)
+Model artifacts: data/models/horizon_18m/ (git SHA 5ec5d78e)
 ================================================================================
