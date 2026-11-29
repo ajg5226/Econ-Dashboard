@@ -1,19 +1,19 @@
 ================================================================================
 RECESSION PREDICTION ENGINE — EXECUTIVE REPORT
-Report Generated: 2026-11-22 10:40:10
+Report Generated: 2026-11-29 11:25:30
 ================================================================================
 
 RECESSION PROBABILITY — 6 MONTHS FORWARD
 As of: 2026-05-31
-Decision Threshold: 0.100 (optimized via calibrated training F1 with precision/recall tie-breaks)
+Decision Threshold: 0.110 (optimized via calibrated training F1 with precision/recall tie-breaks)
 --------------------------------------------------------------------------------
 
 MODEL PREDICTIONS:
-  PROBIT              :   4.0%  (weight: 0.333)
-  RANDOM_FOREST       :  16.2%  (weight: 0.333)
-  XGBOOST             :  19.8%  (diagnostic only)
+  PROBIT              :   6.0%  (weight: 0.333)
+  RANDOM_FOREST       :  15.1%  (weight: 0.333)
+  XGBOOST             :  18.8%  (diagnostic only)
   MARKOV_SWITCHING    :  50.0%  (diagnostic only)
-  ENSEMBLE            :   0.2%  (equal weight active)
+  ENSEMBLE            :   0.3%  (equal weight active)
 
 ================================================================================
 SIGNAL: LOW RISK — Economy appears stable
@@ -47,14 +47,14 @@ METHODOLOGY:
 SECONDARY SIGNAL — 18 MONTHS FORWARD (A3 horizon)
 ================================================================================
 As of: 2026-11-30
-Ensemble probability (18M forward): 35.6%
-Decision threshold (18M):          38.0%
-Gap vs threshold:                  -2.4pp
+Ensemble probability (18M forward): 33.5%
+Decision threshold (18M):          37.0%
+Gap vs threshold:                  -3.5pp
 Signal:                            CALM (below 18M threshold)
 
 Active models: probit, random_forest, xgboost
 Weights:       probit=0.33, random_forest=0.33, xgboost=0.33
-Training CV:   AUC 0.693, PR-AUC 0.206
+Training CV:   AUC 0.689, PR-AUC 0.205
 
 The 18M horizon is a secondary signal added post-A3. It asks:
 "Is a recession likely to start within the next 18 months?"
@@ -63,5 +63,5 @@ predictions surface stronger peaks for Dot-com / S&L / GFC
 than 6M does — useful for early-stage monitoring. The 6M
 signal above remains the primary, more time-specific forecast.
 
-Model artifacts: data/models/horizon_18m/ (git SHA 5ec5d78e)
+Model artifacts: data/models/horizon_18m/ (git SHA cd1e7d45)
 ================================================================================
