@@ -1,6 +1,6 @@
 {
-  "timestamp_utc": "2026-11-29T11:30:19.777533Z",
-  "git_sha": "cd1e7d454970226dc40dcb3f2c971e758a7e1eb5",
+  "timestamp_utc": "2026-12-06T11:23:27.359159Z",
+  "git_sha": "7c2da070809392993ccc5189068eb170c6940d0c",
   "python_version": "3.11.18",
   "horizon_months": 18,
   "train_end_date": null,
@@ -11,7 +11,7 @@
     "force_preferred_ensemble_calibrator": true
   },
   "threshold_override": null,
-  "decision_threshold_used": 0.37,
+  "decision_threshold_used": 0.35,
   "threshold_method": "calibrated training F1 with precision/recall tie-breaks",
   "ensemble_method": "equal_weight_active",
   "active_models": [
@@ -26,24 +26,24 @@
     "xgboost": 0.3333333333333333
   },
   "ensemble_metrics": {
-    "auc": 0.6890581717451524,
-    "pr_auc": 0.20511912532116439,
-    "brier": 0.1981799523128971,
-    "logloss": 0.5513158279459491
+    "auc": 0.6897025171624714,
+    "pr_auc": 0.20492585313111655,
+    "brier": 0.20609582491757752,
+    "logloss": 0.573676654143256
   },
-  "predictions_rows": 151,
-  "latest_prediction_date": "2026-11-30",
-  "latest_known_outcome_date": "2025-05-31",
+  "predictions_rows": 152,
+  "latest_prediction_date": "2026-12-31",
+  "latest_known_outcome_date": "2025-06-30",
   "threshold_diagnostics": {
-    "winner_threshold": 0.37,
-    "winner_f1": 0.960674,
-    "threshold_plateau_width_01": 16,
-    "threshold_plateau_width_005": 7,
+    "winner_threshold": 0.35,
+    "winner_f1": 0.958449,
+    "threshold_plateau_width_01": 17,
+    "threshold_plateau_width_005": 14,
     "threshold_plateau_range": [
       0.32,
-      0.47
+      0.48
     ],
-    "threshold_plateau_span_01": 0.15,
+    "threshold_plateau_span_01": 0.16,
     "is_flat_plateau_warning": true
   }
 }
