@@ -1,6 +1,6 @@
 ================================================================================
 RECESSION PREDICTION ENGINE — EXECUTIVE REPORT
-Report Generated: 2026-12-06 11:19:15
+Report Generated: 2026-12-13 16:58:44
 ================================================================================
 
 RECESSION PROBABILITY — 6 MONTHS FORWARD
@@ -47,14 +47,14 @@ METHODOLOGY:
 SECONDARY SIGNAL — 18 MONTHS FORWARD (A3 horizon)
 ================================================================================
 As of: 2026-12-31
-Ensemble probability (18M forward): 36.1%
-Decision threshold (18M):          35.0%
-Gap vs threshold:                  +1.1pp
-Signal:                            ELEVATED (crosses 18M threshold)
+Ensemble probability (18M forward): 37.0%
+Decision threshold (18M):          37.0%
+Gap vs threshold:                  -0.0pp
+Signal:                            CALM (below 18M threshold)
 
 Active models: probit, random_forest, xgboost
 Weights:       probit=0.33, random_forest=0.33, xgboost=0.33
-Training CV:   AUC 0.690, PR-AUC 0.205
+Training CV:   AUC 0.688, PR-AUC 0.204
 
 The 18M horizon is a secondary signal added post-A3. It asks:
 "Is a recession likely to start within the next 18 months?"
@@ -63,5 +63,5 @@ predictions surface stronger peaks for Dot-com / S&L / GFC
 than 6M does — useful for early-stage monitoring. The 6M
 signal above remains the primary, more time-specific forecast.
 
-Model artifacts: data/models/horizon_18m/ (git SHA 7c2da070)
+Model artifacts: data/models/horizon_18m/ (git SHA 61af1d5e)
 ================================================================================

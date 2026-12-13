@@ -5,8 +5,8 @@
   "method_key": "stationary_block_bootstrap",
   "block_size_months": 12,
   "empirical_coverage_on_backtest": null,
-  "latest_ci_lower": 0.3279488759957375,
-  "latest_ci_upper": 0.7955084485712092,
-  "latest_model_spread": 0.15282050609588627,
-  "timestamp": "2026-12-06T11:23:27.361190"
+  "latest_ci_lower": 0.3405403502458182,
+  "latest_ci_upper": 0.7986159660841927,
+  "latest_model_spread": 0.15066666245460514,
+  "timestamp": "2026-12-13T17:04:02.254766"
 }

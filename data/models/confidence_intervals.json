@@ -6,7 +6,7 @@
   "block_size_months": 12,
   "empirical_coverage_on_backtest": null,
   "latest_ci_lower": 0.0,
-  "latest_ci_upper": 0.1282272459224328,
-  "latest_model_spread": 0.17285714983940123,
-  "timestamp": "2026-12-06T11:19:15.322585"
+  "latest_ci_upper": 0.1286307855871928,
+  "latest_model_spread": 0.17337662816047666,
+  "timestamp": "2026-12-13T16:58:44.552262"
 }

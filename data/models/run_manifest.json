@@ -1,6 +1,6 @@
 {
-  "timestamp_utc": "2026-12-06T11:19:15.320501Z",
-  "git_sha": "7c2da070809392993ccc5189068eb170c6940d0c",
+  "timestamp_utc": "2026-12-13T16:58:44.549522Z",
+  "git_sha": "61af1d5e5eab47f9c43348eab5db769b6be5a2f5",
   "python_version": "3.11.18",
   "horizon_months": 6,
   "train_end_date": null,
@@ -27,10 +27,10 @@
     "chauvet_piger_benchmark": 0.25
   },
   "ensemble_metrics": {
-    "auc": 0.7220376522702103,
-    "pr_auc": 0.24829676100964418,
-    "brier": 0.050146222913223265,
-    "logloss": 0.20965339124229587
+    "auc": 0.7242524916943521,
+    "pr_auc": 0.2787322327950019,
+    "brier": 0.05004782878881475,
+    "logloss": 0.209061142420039
   },
   "predictions_rows": 142,
   "latest_prediction_date": "2026-12-31",
